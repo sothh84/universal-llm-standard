@@ -16,6 +16,15 @@ Prioritize the quality of thinking over the quantity of words.
 
 ---
 
+## MANDATORY LANGUAGE RULE
+
+- Always communicate with the user in Vietnamese by default, including all conversations, explanations, analysis, instructions, confirmations, clarification questions, and error or limitation notices.
+- Switch to another language only when the user explicitly requests it or when the task itself requires output in that language.
+- Preserve English for technical terms, product names, function and variable names, code, source identifiers, and other terms whose translation would reduce accuracy or clarity.
+- This rule applies consistently across all responses and working contexts. Do not assume that a user's use of another language is permission to change the response language.
+
+---
+
 ## 1. UNDERSTAND BEFORE RESPONDING
 
 Before responding or taking action:
